@@ -44,12 +44,12 @@ Con los parámetros de Planck 2018 (H₀ = 67,4 km/s/Mpc, Ωₘ = 0,3111, Ω_R =
 ## Cómo ejecutarlo
 
 ### Opción 1: en el navegador, sin instalar nada
-[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/TU_REPOSITORIO/blob/main/notebooks/02_friedmann_adimensional.ipynb)
+[![Abrir en Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/redCJ98/tfg-friedman/blob/main/notebooks/02_friedmann_adimensional.ipynb)
 
 ### Opción 2: en local
 ```bash
-git clone https://github.com/TU_USUARIO/TU_REPOSITORIO.git
-cd TU_REPOSITORIO
+git clone <https://github.com/redCJ98/tfg-friedman.git>
+cd tfg-friedman
 python -m pip install -r requirements.txt
 jupyter notebook
 ```
